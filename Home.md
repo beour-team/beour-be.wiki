@@ -137,7 +137,7 @@
 <br>
 
 ## 🛠 코드 컨벤션
-- 기본적으로 [Google Java Style Guide](https://google.github.io/styleguide/javastyle.html)를 따릅니다.
+- 기본적으로 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)를 따릅니다.
 - 단, 탭 사이즈는 2에서 **4**로 변경하여 사용합니다.
 <br>
 <br>
