@@ -83,7 +83,7 @@
 <br>
 
 ## 🛢 ERD
-- [BE:OUR의 ERD](https://github.com/99hyeon/beour-be/wiki/ERD)
+- [BE:OUR의 ERD](https://github.com/beour-team/beour-be/wiki/ERD)
 <br>
 <br>
 
@@ -127,12 +127,12 @@
 <br>
 
 ## 📂 브랜치 전략
-- [브랜치 전략](https://github.com/99hyeon/beour-be/wiki/Branch-strategy)
+- [브랜치 전략](https://github.com/beour-team/beour-be/wiki/Branch-strategy)
 <br>
 <br>
 
 ## 📝 커밋 컨벤션
-- [Commit Convention](https://github.com/99hyeon/beour-be/wiki/Commit-Convention)
+- [Commit Convention](https://github.com/beour-team/beour-be/wiki/Commit-Convention)
 <br>
 <br>
 
