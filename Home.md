@@ -28,9 +28,9 @@
 | Language  | Java 17                                                    |
 | Framework | Spring Boot, Spring Security, Spring Data JPA             |
 | DB        | MySQL                                                      |
-| Infra     | AWS EC2, RDS, S3, Route53, Nginx                           |
+| Infra     | AWS EC2(Docker container: Spring Boot, MySQL), Nginx, AWS S3, CloudFront, Route53     |
 | Auth      | JWT (Access/Refresh), Cookie 기반 인증                    |
-| CI/CD     | GitHub Actions, Docker, (추가 예정)                       |
+| CI/CD     | GitHub Actions, Docker, Discord webhooks                 |
 <br>
 <br>
 
@@ -119,10 +119,23 @@
 <br>
 <br>
 
-## 🚀 배포 전략(추가 예정)
-- AWS EC2 + Nginx 기반 배포
-- GitHub Actions를 통한 CI/CD 구성 예정
-- HTTPS 인증서, 환경 분리, Docker 기반 인프라 정리 예정
+## 🚀 배포 전략
+beour 프로젝트는 백엔드와 프론트엔드가 별도의 레포지토리 및 배포 환경을 가지고 있으며, 각기 최적화된 인프라와 자동화 파이프라인을 통해 효율적이고 안정적인 서비스 배포를 구현하고 있습니다.
+
+1. **백엔드 배포 전략**
+
+   * **인프라**: AWS EC2 인스턴스에 Docker 컨테이너로 Spring Boot 애플리케이션과 MySQL 데이터베이스를 배포하여, 환경 일관성과 관리 편의성을 확보했습니다.
+   * **웹서버**: Nginx를 리버스 프록시로 설정하여 트래픽을 백엔드 애플리케이션에 전달하며, 보안 및 성능 최적화를 도모했습니다.
+   * **CI/CD**: GitHub Actions 워크플로우를 통해 Main으로 PUSH 시 자동으로 빌드, 테스트, Docker 이미지 생성 및 EC2에 배포까지 이어지는 완전 자동화 파이프라인을 구축했습니다.
+   * **협업 알림**: Discord 웹훅을 활용해 Pull Request, Discussions 등 주요 GitHub 이벤트를 팀원에게 실시간으로 공유함으로써 신속한 피드백과 소통을 지원했습니다.
+
+2. **프론트엔드 배포 전략**
+
+   * **인프라**: AWS S3를 정적 웹 호스팅용 스토리지로 사용하고, CloudFront CDN을 통해 전 세계에 빠른 콘텐츠 전송을 지원했습니다.
+   * **도메인 관리**: Route53을 통해 도메인 네임 시스템(DNS)을 관리하며, 사용자 접근성을 높였습니다.
+   * **CI/CD**: GitHub Actions를 사용하여 프론트엔드 코드가 main 브랜치에 병합될 때마다 자동으로 빌드 및 S3 배포가 진행되도록 설정해 배포 효율성을 극대화했습니다.
+   * **협업 알림**: Discord 웹훅을 활용해 Pull Request 등 주요 GitHub 이벤트를 팀원에게 실시간으로 공유함으로써 신속한 피드백과 소통을 지원했습니다.
+
 <br>
 <br>
 
