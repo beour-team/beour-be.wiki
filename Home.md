@@ -113,9 +113,9 @@
 <br>
 <br>
 
-## 📘 API 명세(추가 예정)
-- Swagger 주소: (추가 예정)
-- 인증, 예약, 리뷰 관련 전체 API 문서화 예정
+## 📘 API 명세서
+- Swagger 주소: https://beour.store/swagger-ui/index.html
+- Notion 주소: https://www.notion.so/BE-API-1e97d6e83faf803083cfc123eaa4c6ff
 <br>
 <br>
 
