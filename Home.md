@@ -26,11 +26,13 @@
 | 분류      | 기술                                                       |
 |-----------|------------------------------------------------------------|
 | Language  | Java 17                                                    |
-| Framework | Spring Boot, Spring Security, Spring Data JPA             |
+| Framework | Spring Boot 3.4.5, Spring Security, Spring Data JPA             |
 | DB        | MySQL                                                      |
-| Infra     | AWS EC2(Docker container: Spring Boot, MySQL), Nginx, AWS S3, CloudFront, Route53     |
 | Auth      | JWT (Access/Refresh), Cookie 기반 인증                    |
+| Build Tool       | Gradle                                            |
+| Infra     | AWS EC2(Docker container: Spring Boot, MySQL), Nginx, AWS S3, CloudFront, Route53     |
 | CI/CD     | GitHub Actions, Docker, Discord webhooks                 |
+| Version Control  | Git / GitHub                                      |
 <br>
 <br>
 
