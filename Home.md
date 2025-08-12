@@ -124,6 +124,8 @@
 ## 🚀 배포 전략
 beour 프로젝트는 백엔드와 프론트엔드가 별도의 레포지토리 및 배포 환경을 가지고 있으며, 각기 최적화된 인프라와 자동화 파이프라인을 통해 효율적이고 안정적인 서비스 배포를 구현하고 있습니다.
 
+<img alt="beour drawio" src="https://github.com/user-attachments/assets/0e5aa8e4-4400-4ab8-8061-4c7a5e64de35" />
+
 1. **백엔드 배포 전략**
 
    * **인프라**: AWS EC2 인스턴스에 Docker 컨테이너로 Spring Boot 애플리케이션과 MySQL 데이터베이스를 배포하여, 환경 일관성과 관리 편의성을 확보했습니다.
